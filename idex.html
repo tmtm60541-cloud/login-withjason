@@ -1,0 +1,78 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD System</title>
+
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>ระบบ CRUD</h1>
+
+        <section class="create">
+            <h2>เพิ่มข้อมูล</h2>
+
+            <form>
+                <input type="text" id="name" placeholder="ชื่อ">
+                <input type="email" id="email" placeholder="Email">
+                <input type="text" id="image" placeholder="URL รูปภาพ">
+
+                <button type="submit">เพิ่มข้อมูล</button>
+            </form>
+        </section>
+
+        <section class="read">
+            <h2>แสดงข้อมูล</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>รูปภาพ</th>
+                        <th>ชื่อ</th>
+                        <th>Email</th>
+                        <th>จัดการ</th>
+                    </tr>
+                </thead>
+
+                <tbody id="data">
+               
+                </tbody>
+            </table>
+        </section>
+
+
+       
+        <section class="update">
+            <h2>แก้ไขข้อมูล</h2>
+
+            <form>
+                <input type="text" id="editId" placeholder="ID">
+                <input type="text" id="editName" placeholder="ชื่อ">
+                <input type="email" id="editEmail" placeholder="Email">
+                <input type="text" id="editImage" placeholder="URL รูปภาพ">
+
+                <button type="submit">แก้ไขข้อมูล</button>
+            </form>
+        </section>
+
+
+    
+        <section class="delete">
+            <h2>ลบข้อมูล</h2>
+
+            <input type="text" id="deleteId" placeholder="ID">
+
+            <button type="button">
+                ลบข้อมูล
+            </button>
+        </section>
+
+    </div>
+
+</body>
+</html>
+```
